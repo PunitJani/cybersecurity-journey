@@ -87,6 +87,20 @@ and instantly became **root** (uid=0) — full control of the machine.
 Website bug → fake admin login → turned on code execution → ran commands → got a live shell → found a free pass to root → became root.
 
 
+
+***********FOUND*********
+INSIDE - DC-1
+--------
+whoami
+www-data
+---------
+THEN - ls -la (found this flag txt file)
+cat flag1.txt
+Every good CMS needs a config file - and so do you.
+
+
+
+
 ----------------> Here is only stable low level reverse shell access <-------------------
 
 
