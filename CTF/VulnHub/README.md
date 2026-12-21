@@ -1,6 +1,7 @@
-====================================================================
-DC-1 VulnHub Machine - Complete Walkthrough & Exploitation Notes
-====================================================================
+======================================================
+DC-1 VulnHub Machine -
+            Complete Walkthrough & Exploitation Notes
+======================================================
 
 --- [1. Target Overview] ---
 * Target Name:  DC-1 (VulnHub)
